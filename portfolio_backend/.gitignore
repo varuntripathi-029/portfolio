@@ -1,33 +1,99 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+####################################################
+# 🧩 UNIVERSAL IGNORE FILE for SPRING + REACT setup
+####################################################
 
-### STS ###
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Logs ###
+*.log
+logs/
+*.out
+
+####################################################
+# 🖥 BACKEND (Spring Boot / Java)
+####################################################
+
+# Build & IDE
+target/
+build/
+out/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / STS
 .apt_generated
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
 .sts4-cache
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
+# NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
+# VS Code Java extensions
 .vscode/
+
+# Sensitive Spring Configs
+portfolio_backend/src/main/resources/application.properties
+*.env
+*.key
+*.pem
+
+####################################################
+# 🌐 FRONTEND (React / Node)
+####################################################
+
+# Dependencies
+pf_fe/node_modules/
+pf_fe/build/
+pf_fe/dist/
+pf_fe/.parcel-cache/
+
+# Env & local configs
+pf_fe/.env
+pf_fe/.env.local
+pf_fe/.env.development.local
+pf_fe/.env.test.local
+pf_fe/.env.production.local
+
+# Logs & misc
+pf_fe/npm-debug.log*
+pf_fe/yarn-debug.log*
+pf_fe/yarn-error.log*
+pf_fe/package-lock.json
+
+####################################################
+# 📄 Miscellaneous
+####################################################
+
+# JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Maven Wrapper logs
+mvnw.cmd
+mvnw
+
+# HELP.md file not needed
+HELP.md
